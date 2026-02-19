@@ -297,4 +297,4 @@ PRs welcome. This project is itself a great test case for opx — try writing a 
 
 ## License
 
-MIT
+Apache 2.0
